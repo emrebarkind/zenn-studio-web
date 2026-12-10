@@ -44,9 +44,11 @@ eklenecek ve sıra ona göre düzenlenecek.
 | yazıldı | Ders sonrası ve dinlenme günü: kaslar ağrırsa ne yapmalı? Yeni başlayan için sade rehber | kas ağrısı spor sonrası | fonksiyonel-antrenman |
 | yazıldı | Antrenör nasıl seçilir? İlk görüşmede sorabileceğin 5 soru | tekirdağ antrenör | fonksiyonel-antrenman |
 | yazıldı | Sabah mı akşam mı antrenman? Ders saatini seçerken nelere bakmalı | tekirdağ sabah antrenmanı | fonksiyonel-antrenman |
-| sırada | Pilates için nasıl bir kıyafet ve ayakkabı? Mat, Reformer ve Spinning için sade liste | tekirdağ pilates kıyafet | mat-pilates |
+| yazıldı | Pilates için nasıl bir kıyafet ve ayakkabı? Mat, Reformer ve Spinning için sade liste | tekirdağ pilates kıyafet | mat-pilates |
 | sırada | Spor yaparken motivasyon düştüğünde ne yapılır? Dersi aksatmamak için üç küçük numara | spor motivasyonu | fonksiyonel-antrenman |
 | sırada | Düzenli spor alışkanlığı nasıl kurulur? İlk 4 haftada işe yarayan beş küçük adım | spor alışkanlığı kazanmak | fonksiyonel-antrenman |
+| sırada | Pilates sonrası boyun ve omuz gerginliği: nefes ve duruş için üç basit alışkanlık | pilates nefes nasıl alınır | mat-pilates |
+| sırada | Spinning'de ilk ay: sele, direnç ve tempo ayarı nasıl öğrenilir? | spinning ayar nasıl yapılır | spinning |
 
 ## Eksik bilgiler
 
@@ -55,4 +57,5 @@ yazılarda kullanılabilir.
 
 - Otopark ya da ulaşım bilgisi
 - Soyunma odası, duş ve dolap var mı? Mat Pilates için mat stüdyoda mı veriliyor, yoksa üye kendi matını mı getiriyor?
+- Spinning için özel bisiklet ayakkabısı gerekiyor mu, yoksa spor ayakkabı yeterli mi?
 - Bir üye aynı pakette hem Mat Pilates hem Spinning derslerini karıştırabiliyor mu (paket bir branşa mı bağlı)?
