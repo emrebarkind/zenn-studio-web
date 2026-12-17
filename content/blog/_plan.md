@@ -46,11 +46,12 @@ eklenecek ve sıra ona göre düzenlenecek.
 | yazıldı | Sabah mı akşam mı antrenman? Ders saatini seçerken nelere bakmalı | tekirdağ sabah antrenmanı | fonksiyonel-antrenman |
 | yazıldı | Pilates için nasıl bir kıyafet ve ayakkabı? Mat, Reformer ve Spinning için sade liste | tekirdağ pilates kıyafet | mat-pilates |
 | yazıldı | Spor yaparken motivasyon düştüğünde ne yapılır? Dersi aksatmamak için üç küçük numara | spor motivasyonu | fonksiyonel-antrenman |
-| sırada | Düzenli spor alışkanlığı nasıl kurulur? İlk 4 haftada işe yarayan beş küçük adım | spor alışkanlığı kazanmak | fonksiyonel-antrenman |
+| yazıldı | Düzenli spor alışkanlığı nasıl kurulur? İlk 4 haftada işe yarayan beş küçük adım | spor alışkanlığı kazanmak | fonksiyonel-antrenman |
 | sırada | Pilates sonrası boyun ve omuz gerginliği: nefes ve duruş için üç basit alışkanlık | pilates nefes nasıl alınır | mat-pilates |
 | sırada | Spinning'de ilk ay: sele, direnç ve tempo ayarı nasıl öğrenilir? | spinning ayar nasıl yapılır | spinning |
 | sırada | Pilatese yeni başlayanlar için 5 temel kavram: nefes, merkez, nötr omurga, akış, kontrol | pilates terimleri | mat-pilates |
 | sırada | Kickboks dersinde ilk kez torbaya vurmak: duruş, el pozisyonu ve ilk yedi vuruş | kickboks duruşu nasıl olmalı | kickboks |
+| sırada | Haftalık ders planı yaparken en sık yapılan 5 hata: yeni başlayanlar için kontrol listesi | spor programı hataları | fonksiyonel-antrenman |
 
 ## Eksik bilgiler
 
